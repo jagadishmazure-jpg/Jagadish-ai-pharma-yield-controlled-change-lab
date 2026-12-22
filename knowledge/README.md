@@ -1,0 +1,1 @@
+# Knowledge notes\n\nYield: measurement first, comparable baseline, competing explanations, controlled change. Fictional examples only.\n
